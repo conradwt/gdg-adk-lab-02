@@ -1,11 +1,8 @@
 # GDG ADK LAB 02
 
-## Setup
-
-## Authentication
+## Setup and Requirements
 
 - Option A - Google Gemini API Key
-
   1. set environment variables in .env file
 
      ```zsh
@@ -21,7 +18,6 @@
      ```
 
 - Option B - Google Vertex AI
-
   1. set environment variables in .env file
 
      ```zsh
@@ -49,13 +45,13 @@
      gcloud auth application-default set-quota-project QUOTA_PROJECT_ID
      ```
 
-  4. enable Google Cloud Logging API for PROJECT_ID
+  5. enable Google Cloud Logging API for PROJECT_ID
 
      ```zsh
      gcloud services enable logging.googleapis.com --project=PROJECT_ID
      ```
 
-  5. enable Google Vertex API for PROJECT_ID
+  6. enable Google Vertex API for PROJECT_ID
 
      ```zsh
      gcloud services enable aiplatform.googleapis.com --project=PROJECT_ID
